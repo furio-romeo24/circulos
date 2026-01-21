@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#contenedor {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 8px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.circulo {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 12px;
+  user-select: none;
+}
+
+.circulo.activo {
+  background-color: green;
+  color: white;
+}
